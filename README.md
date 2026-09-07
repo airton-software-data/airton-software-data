@@ -1,16 +1,35 @@
-## Hi there 👋
+# Olá, sou o Airton Lopes 👋
 
-<!--
-**airton-software-data/airton-software-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Estudante de Ciência de Dados & Desenvolvedor Python / Django**
 
-Here are some ideas to get you started:
+Profissional com mais de 16 anos de experiência consolidada em rotinas administrativas, fluxos de atendimento e processos operacionais no setor da saúde pública, em transição estruturada de carreira para **Ciência de Dados** e **Desenvolvimento de Software**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Busco unir minha vivência em regras de negócio, governança de dados ambulatoriais e rotinas institucionais à capacidade técnica de construir soluções completas de ponta a ponta: ingestão e tratamento de bases de dados com Python, arquitetura web robusta com Django, persistência em SQLite e visualização analítica geoespacial.
+
+---
+
+### 🛠️ Stack & Ferramentas Aplicadas
+
+- **Linguagem Principal & Backend:** Python 3, Django (Models, ORM, Views, Migrations, Templates), SQLite
+- **Engenharia de Dados (Em Consolidação):** Pandas (ETL de microdados, filtros, agregações e limpeza), Consumo de APIs REST (Requests)
+- **Frontend & Visualização:** HTML5 semântico, CSS3 (Grid/Flexbox responsivo), Chart.js, Leaflet.js (mapas interativos)
+- **Ambiente de Desenvolvimento:** Git, GitHub, VS Code, PowerShell, Ambientes Virtuais (venv)
+- **Domínio de Negócio:** Mapeamento de processos operacionais (BPMN), rotinas em saúde pública, auditorias e rastreabilidade documental
+
+---
+
+### 📌 Projeto em Destaque
+
+- **[BioClimaAlertas](https://github.com/airton-software-data/BioClimaAlertas):** 
+  Plataforma integrada de vigilância epidemiológica e climática desenvolvida em Django e Python. O sistema realiza a ingestão de microdados de sarampo com Pandas, monitora anomalias do El Niño (NOAA/CPC) e acumulados pluviométricos (Open-Meteo com cache), correlacionando quebra de cobertura vacinal a alertas de risco e gerando protocolos operacionais imediatos para equipes de saúde.
+
+---
+
+### 🎯 Objetivo Profissional
+Atuar em funções de **Desenvolvimento Júnior (Python/Django)** ou **Análise/Ciência de Dados Júnior**, contribuindo na automação de processos, integração de dados e suporte técnico orientado à tomada de decisão.
+
+---
+
+📫 **Como me encontrar:**
+- GitHub: [github.com/airton-software-data](https://github.com/airton-software-data)
+- LinkedIn: https://www.linkedin.com/in/airton-pereira-lopes/
