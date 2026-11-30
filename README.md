@@ -23,7 +23,7 @@ Busco unir minha vivência em regras de negócio, governança de dados ambulator
 - **[BioClimaAlertas](https://github.com/airton-software-data/BioClimaAlertas):** 
   Plataforma integrada de vigilância epidemiológica e climática desenvolvida em Django e Python. O sistema realiza a ingestão de microdados de sarampo com Pandas, monitora anomalias do El Niño (NOAA/CPC) e acumulados pluviométricos (Open-Meteo com cache), correlacionando quebra de cobertura vacinal a alertas de risco e gerando protocolos operacionais imediatos para equipes de saúde.
 
-- **[SGPFA]** 
+- **[SGPFA](https://github.com/airton-software-data/sgpfa-postgresql):** 
 
 ---
 
