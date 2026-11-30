@@ -23,7 +23,7 @@ Busco unir minha vivência em regras de negócio, governança de dados ambulator
 - **[BioClimaAlertas](https://github.com/airton-software-data/BioClimaAlertas):** 
   Plataforma integrada de vigilância epidemiológica e climática desenvolvida em Django e Python. O sistema realiza a ingestão de microdados de sarampo com Pandas, monitora anomalias do El Niño (NOAA/CPC) e acumulados pluviométricos (Open-Meteo com cache), correlacionando quebra de cobertura vacinal a alertas de risco e gerando protocolos operacionais imediatos para equipes de saúde.
 
-- **[SGPFA](https://github.com/airton-software-data/sgpfa-postgresql):** 
+- **[SGPFA](https://github.com/airton-software-data/sgpfa-postgresql):** Modelagem relacional normalizada (1FN a 3FN) e implementação SQL (DDL e DML) em **PostgreSQL 17** e **pgAdmin 4** para o *Sistema de Gestão de Prontuários e Fluxo de Atendimento Ambulatorial*, cobrindo pacientes, profissionais, setores, prontuários, atendimentos, movimentações com integridade referencial, consultas com `JOIN`, alterações/exclusões controladas (`UPDATE`/`DELETE`) e documentação executiva (`README.md`).
 
 ---
 
