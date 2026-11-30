@@ -4,7 +4,7 @@
 
 Profissional com mais de 16 anos de experiência consolidada em rotinas administrativas, fluxos de atendimento e processos operacionais no setor da saúde pública, em transição estruturada de carreira para **Ciência de Dados** e **Desenvolvimento de Software**.
 
-Busco unir minha vivência em regras de negócio, governança de dados ambulatoriais e rotinas institucionais à capacidade técnica de construir soluções completas de ponta a ponta: ingestão e tratamento de bases de dados com Python, arquitetura web robusta com Django, persistência em SQLite e visualização analítica geoespacial.
+Busco unir minha vivência em regras de negócio, governança de dados ambulatoriais e rotinas institucionais à capacidade técnica de construir soluções completas de ponta a ponta: ingestão e tratamento de bases de dados com Python, arquitetura web robusta com Django, persistência em SQLite, PostgreSQL e visualização analítica geoespacial.
 
 ---
 
