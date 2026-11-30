@@ -10,7 +10,7 @@ Busco unir minha vivência em regras de negócio, governança de dados ambulator
 
 ### 🛠️ Stack & Ferramentas Aplicadas
 
-- **Linguagem Principal & Backend:** Python 3, Django (Models, ORM, Views, Migrations, Templates), SQLite
+- **Linguagem Principal & Backend:** Python 3, Django (Models, ORM, Views, Migrations, Templates), SQLite e PostgreSQL
 - **Engenharia de Dados (Em Consolidação):** Pandas (ETL de microdados, filtros, agregações e limpeza), Consumo de APIs REST (Requests)
 - **Frontend & Visualização:** HTML5 semântico, CSS3 (Grid/Flexbox responsivo), Chart.js, Leaflet.js (mapas interativos)
 - **Ambiente de Desenvolvimento:** Git, GitHub, VS Code, PowerShell, Ambientes Virtuais (venv)
@@ -22,6 +22,8 @@ Busco unir minha vivência em regras de negócio, governança de dados ambulator
 
 - **[BioClimaAlertas](https://github.com/airton-software-data/BioClimaAlertas):** 
   Plataforma integrada de vigilância epidemiológica e climática desenvolvida em Django e Python. O sistema realiza a ingestão de microdados de sarampo com Pandas, monitora anomalias do El Niño (NOAA/CPC) e acumulados pluviométricos (Open-Meteo com cache), correlacionando quebra de cobertura vacinal a alertas de risco e gerando protocolos operacionais imediatos para equipes de saúde.
+
+- **[SGPFA]** 
 
 ---
 
